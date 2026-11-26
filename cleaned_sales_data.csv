@@ -1,0 +1,10 @@
+Date,Product,Category,Sales,Quantity,Region,Month
+2026-01-05,Laptop,Electronics,50000,2,Chennai,January
+2026-01-10,Mobile,Electronics,30000,3,Bangalore,January
+2026-01-15,Tablet,Electronics,20000,2,Hyderabad,January
+2026-02-05,Laptop,Electronics,60000,2,Chennai,February
+2026-02-10,Mobile,Electronics,35000,4,Bangalore,February
+2026-02-15,Tablet,Electronics,25000,3,Hyderabad,February
+2026-03-05,Keyboard,Accessories,5000,5,Chennai,March
+2026-03-10,Mouse,Accessories,3000,6,Bangalore,March
+2026-03-15,Monitor,Electronics,15000,2,Hyderabad,March
